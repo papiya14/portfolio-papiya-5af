@@ -1,0 +1,672 @@
+<!Doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/daisyui@5"
+    rel="stylesheet"
+    type="text/css"
+  />
+
+  <title>Papiya Portfolio</title>
+</head>
+
+<body class="bg-[#fff0f6]">
+
+  <!-- HEADER -->
+  
+  <header class="flex bg-[#ffe4ec] relative overflow-hidden">
+<div><img class="h-[560px] ml-[23px] mt-[38px]" src="./assets/developer.png"></div>
+    <div>
+      <img
+        class="mt-[35px] ml-[20px] mr-[60px] h-[700px]"
+        src="developer.png"
+        alt=""
+      />
+    </div>
+
+    <div class="flex-1 relative">
+
+      <!-- NAVBAR -->
+      <nav class="flex items-center justify-between mt-[40px] mr-[60px]">
+
+        <h1 class="font-bold text-[45px] text-[#b30059]">
+          Pa<span class="text-[#ff4da6]">p</span>iya
+        </h1>
+
+        <div class="flex items-center gap-[40px]">
+
+          <p class="text-[#cc0066] cursor-pointer hover:text-[#ff4da6]">
+            Portfolio
+          </p>
+
+          <p class="text-[#cc0066] cursor-pointer hover:text-[#ff4da6]">
+            Blog
+          </p>
+
+          <button
+            class="btn bg-[#ff4da6] hover:bg-[#e60073] text-white border-none px-[28px]"
+          >
+            Hire Me
+          </button>
+
+        </div>
+
+      </nav>
+
+      <!-- HERO SECTION -->
+      <section class="flex items-center justify-between mt-[40px]">
+
+        <div class="max-w-[550px]">
+
+          <p class="font-semibold text-[45px] text-[#cc0066]">
+            Hi, I am
+          </p>
+
+          <h1
+            class="font-bold text-[70px] leading-tight text-[#b30059] mb-[20px]"
+          >
+            Papiya Sultana 
+          </h1>
+
+          <p
+            class="text-[#7a2952] text-[18px] leading-relaxed mb-[35px]"
+          >
+
+            I am a CSE student at IIUC currently studying in 3rd year.
+            I enjoy web development, programming, and creative design, and
+            I continuously work on improving my technical skills.
+          </p>
+
+          <div class="flex gap-[20px]">
+
+            <button
+              class="btn bg-[#ff4da6] hover:bg-[#e60073] text-white border-none px-[28px]"
+            >
+              ↓ Download CV
+            </button>
+
+            <button
+              class="btn bg-transparent border-[#ff4da6] text-[#ff4da6]"
+            >
+              ✉ Contact
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PROFILE IMAGE -->
+        <div class="relative flex items-center justify-center">
+
+          <div
+            class="absolute w-[450px] h-[450px] bg-[#ffb3d9] rounded-full blur-3xl opacity-40 animate-pulse"
+          ></div>
+
+          <!-- YOUR PHOTO -->
+          <img
+            class="relative z-10 w-[420px] h-[420px] object-cover rounded-full border-[10px] border-white shadow-2xl"
+            src="assets/papiyas.jpeg"
+            alt="Papiya"
+          />
+
+        </div>
+
+      </section>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ABOUT -->
+    <section
+      class="mx-[120px] text-center px-[100px] py-[80px] bg-[#ffe4ec] my-[80px] rounded-[20px] shadow-lg shadow-pink-100"
+    >
+
+      <h2
+        class="font-bold text-[38px] mb-[25px] text-[#b30059]"
+      >
+        About Me
+      </h2>
+
+      <p
+        class="text-[#7a2952] leading-relaxed max-w-[750px] mx-auto text-[17px]"
+      >
+        I am Papiya, a 3rd year CSE student at IIUC with a strong passion for
+        technology and creativity. I enjoy learning new things, building
+        modern websites, and improving my programming skills every day.
+      </p>
+
+      <div class="flex justify-around mt-[45px]">
+
+        <div>
+          <p class="text-[#d63384] text-[15px]">Name</p>
+          <p class="font-bold text-[#b30059] text-[18px]">
+            Papiya Sultana
+          </p>
+        </div>
+
+        <div>
+          <p class="text-[#d63384] text-[15px]">Department</p>
+          <p class="font-bold text-[#b30059] text-[18px]">
+            CSE
+          </p>
+        </div>
+
+        <div>
+          <p class="text-[#d63384] text-[15px]">University</p>
+          <p class="font-bold text-[#b30059] text-[18px]">
+            IIUC
+          </p>
+        </div>
+
+        <div>
+          <p class="text-[#d63384] text-[15px]">Current Year</p>
+          <p class="font-bold text-[#b30059] text-[18px]">
+            3rd Year
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="mx-[130px] py-[70px] text-center">
+
+      <h2
+        class="font-bold text-[40px] text-[#b30059] mb-[20px]"
+      >
+        Technical Skills
+      </h2>
+
+      <p
+        class="text-[#7a2952] max-w-[700px] mx-auto mb-[55px] leading-relaxed text-[16px]"
+      >
+        I enjoy learning modern technologies and continuously improving my
+        programming and development skills.
+      </p>
+
+      <div class="grid grid-cols-4 gap-[25px]">
+
+        <div
+          class="bg-[#ffe4ec] rounded-[16px] p-[28px] text-left hover:shadow-xl transition-all hover:-translate-y-1"
+        >
+
+          <div
+            class="w-[50px] h-[50px] bg-[#ffb3d9] rounded-[10px] flex items-center justify-center mb-[18px]"
+          >
+            <span class="font-bold text-[#b30059]">JS</span>
+          </div>
+
+          <h3
+            class="font-bold text-[18px] mb-[12px] text-[#b30059]"
+          >
+            JavaScript
+          </h3>
+
+          <p class="text-[#7a2952] text-[14px] leading-relaxed">
+            Learning modern JavaScript to build interactive websites.
+          </p>
+
+        </div>
+
+        <div
+          class="bg-[#ffe4ec] rounded-[16px] p-[28px] text-left hover:shadow-xl transition-all hover:-translate-y-1"
+        >
+
+          <div
+            class="w-[50px] h-[50px] bg-[#ffcceb] rounded-[10px] flex items-center justify-center mb-[18px]"
+          >
+           ⚛
+          </div>
+
+          <h3
+            class="font-bold text-[18px] mb-[12px] text-[#b30059]"
+          >
+            React
+          </h3>
+
+          <p class="text-[#7a2952] text-[14px] leading-relaxed">
+            Exploring React for creating modern UI and web applications.
+          </p>
+
+        </div>
+
+    
+        <div
+          class="bg-[#ffe4ec] rounded-[16px] p-[28px] text-left hover:shadow-xl transition-all hover:-translate-y-1"
+        >
+
+          <div
+            class="w-[50px] h-[50px] bg-[#ff4da6] rounded-[10px] flex items-center justify-center mb-[18px] text-white"
+          >
+            C++
+          </div>
+
+          <h3
+            class="font-bold text-[18px] mb-[12px] text-[#b30059]"
+          >
+            C / C++
+          </h3>
+
+          <p class="text-[#7a2952] text-[14px] leading-relaxed">
+            Practicing problem solving, algorithms, and programming fundamentals.
+          </p>
+
+        </div>
+
+        <div
+          class="bg-[#ffe4ec] rounded-[16px] p-[28px] text-left hover:shadow-xl transition-all hover:-translate-y-1"
+        >
+
+          <div
+            class="w-[50px] h-[50px] bg-[#ff80bf] rounded-[10px] flex items-center justify-center mb-[18px] text-white"
+          >
+            DB
+          </div>
+
+          <h3
+            class="font-bold text-[18px] mb-[12px] text-[#b30059]"
+          >
+            MongoDB
+          </h3>
+
+          <p class="text-[#7a2952] text-[14px] leading-relaxed">
+            Learning database management and backend data handling using MongoDB.
+          </p>
+
+        </div>
+
+
+      </div>
+
+    </section>
+  
+
+    <!-- MY EDUCATION SECTION -->
+
+<section class="mx-[120px]">
+
+  <h1
+    class="text-center text-[45px] font-bold text-[#b30059] mb-[70px]"
+  >
+    A summary of My Resume
+  </h1>
+
+  <div class="flex justify-center">
+
+    <div class="w-[700px]">
+
+      <h2
+        class="text-[32px] font-bold text-[#b30059] mb-[40px]"
+      >
+        My Education
+      </h2>
+
+      <!-- ITEM 1 -->
+      <div class="mb-[35px]">
+
+        <h3
+          class="text-[24px] font-bold text-[#222] mb-[10px]"
+        >
+          BSc in Computer Science & Engineering
+        </h3>
+
+        <h4
+          class="text-[18px] text-[#ff4da6] font-semibold mb-[15px]"
+        >
+          International Islamic University Chittagong | 2024 - 2027
+        </h4>
+
+        <p
+          class="text-[16px] text-[#666] leading-[30px]"
+        >
+          Studying core subjects including development, algorithms,
+          database management, and software engineering.
+        </p>
+
+      </div>
+
+      <hr class="border-[#ddd] my-[35px]">
+
+      <!-- ITEM 2 -->
+      <div class="mb-[35px]">
+
+        <h3
+          class="text-[24px] font-bold text-[#222] mb-[10px]"
+        >
+          Higher Secondary Certificate (HSC)
+        </h3>
+
+        <h4
+          class="text-[18px] text-[#ff4da6] font-semibold mb-[15px]"
+        >
+          Chittagong Cantonment Public College | 2021
+        </h4>
+
+        <p
+          class="text-[14x] text-[#666] leading-[30px]"
+        >
+          Completed HSC with Science background, building a 
+          strong foundation in mathematics and logical thinking.
+        </p>
+
+      </div>
+
+      <hr class="border-[#ddd] my-[35px]">
+
+      <!-- ITEM 3 -->
+      <div>
+
+        <h3
+          class="text-[24px] font-bold text-[#222] mb-[10px]"
+        >
+          Secondary School Certificate (SSC)
+        </h3>
+
+        <h4
+          class="text-[18px] text-[#ff4da6] font-semibold mb-[15px]"
+        >
+          Chittagong Cantonment Board High School | 2019
+        </h4>
+
+        <p
+          class="text-[16px] text-[#666] leading-[30px]"
+        >
+          Completed SSC with strong academic performance and interest
+          in technology and computer science.
+        </p>
+
+      </div>
+
+    </div>
+     
+
+
+<!-- EXPERIENCE -->
+    <div>
+
+      <h2
+        class="text-[32px] font-bold text-[#b30059] mb-[40px]"
+      >
+        My Experience
+      </h2>
+
+      <!-- ITEM 1 -->
+      <div class="mb-[35px]">
+
+        <h3
+          class="text-[24px] font-bold text-[#222] mb-[10px]"
+        >
+          Frontend Development Practice
+        </h3>
+
+        <h4
+          class="text-[18px] text-[#ff4da6] font-semibold mb-[15px]"
+        >
+          Self Learning | 2024 - Present
+        </h4>
+
+        <p
+          class="text-[16px] text-[#666] leading-[30px]"
+        >
+          Practicing HTML, CSS, Tailwind CSS, and JavaScript
+          to build responsive and modern websites.
+        </p>
+
+      </div>
+
+      <hr class="border-[#ddd] my-[35px]">
+
+      <!-- ITEM 2 -->
+      <div class="mb-[35px]">
+
+        <h3
+          class="text-[24px] font-bold text-[#222] mb-[10px]"
+        >
+          Portfolio Website Project
+        </h3>
+
+        <h4
+          class="text-[18px] text-[#ff4da6] font-semibold mb-[15px]"
+        >
+          Personal Project | 2025
+        </h4>
+
+        <p
+          class="text-[16px] text-[#666] leading-[30px]"
+        >
+            Designed  developer personal portfolio website
+          using Tailwind CSS and responsive design techniques.
+        </p>
+
+      </div>
+
+      <hr class="border-[#ddd] my-[35px]">
+
+      <!-- ITEM 3 -->
+      <div>
+
+        <h3
+          class="text-[24px] font-bold text-[#222] mb-[10px]"
+        >
+          Problem Solving Practice
+        </h3>
+
+        <h4
+          class="text-[18px] text-[#ff4da6] font-semibold mb-[15px]"
+        >
+          C / C++ Programming
+        </h4>
+
+        <p
+          class="text-[16px] text-[#666] leading-[30px]"
+        >
+          Solving programming problems and improving logical
+          thinking and algorithmic skills.
+        </p>
+
+      </div>
+
+
+
+  </div>
+
+</section>
+
+   
+    <!-- HOBBIES -->
+    <section class="mx-[120px] py-[70px]">
+
+      <h2
+        class="font-bold text-[38px] text-[#b30059] text-center mb-[20px]"
+      >
+        My Hobbies & Interests
+      </h2>
+
+      <p
+        class="text-[#7a2952] text-center max-w-[700px] mx-auto mb-[55px]"
+      >
+        Besides programming and technology, I also enjoy creative activities
+        that inspire me and help me explore new experiences.
+      </p>
+
+      <div class="grid grid-cols-3 gap-[30px]">
+
+        <div
+          class="bg-[#ffe4ec] p-[35px] rounded-[20px] text-center hover:shadow-2xl transition-all hover:-translate-y-2"
+        >
+
+          <div
+            class="w-[80px] h-[80px] bg-[#ffb3d9] rounded-full flex items-center justify-center text-[30px] mx-auto mb-[20px]"
+          >
+            🎨
+          </div>
+
+          <h3
+            class="font-bold text-[24px] text-[#b30059] mb-[15px]"
+          >
+            Art
+          </h3>
+
+          <p class="text-[#7a2952] leading-relaxed">
+            I enjoy drawing and creative design.
+          </p>
+
+        </div>
+
+        <div
+          class="bg-[#ffe4ec] p-[35px] rounded-[20px] text-center hover:shadow-2xl transition-all hover:-translate-y-2"
+        >
+
+          <div
+            class="w-[80px] h-[80px] bg-[#ffcce6] rounded-full flex items-center justify-center text-[30px] mx-auto mb-[20px]"
+          >
+            🍜
+          </div>
+
+          <h3
+            class="font-bold text-[24px] text-[#b30059] mb-[15px]"
+          >
+            Cooking
+          </h3>
+
+          <p class="text-[#7a2952] leading-relaxed">
+            I love trying different recipes and foods.
+          </p>
+
+        </div>
+
+        <div
+          class="bg-[#ffe4ec] p-[35px] rounded-[20px] text-center hover:shadow-2xl transition-all hover:-translate-y-2"
+        >
+
+          <div
+            class="w-[80px] h-[80px] bg-[#ff80bf] rounded-full flex items-center justify-center text-[30px] mx-auto mb-[20px]"
+          >
+            ✈
+          </div>
+
+          <h3
+            class="font-bold text-[24px] text-[#b30059] mb-[15px]"
+          >
+            Traveling
+          </h3>
+
+          <p class="text-[#7a2952] leading-relaxed">
+            Traveling helps me discover new places and experiences.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer
+    class="bg-[#b30059] mt-[80px] px-[120px] py-[70px] text-white"
+  >
+
+    <div class="grid grid-cols-2 gap-[60px]">
+
+      <div>
+
+        <h3
+          class="font-bold text-[30px] mb-[20px]"
+        >
+          Lets Connect
+        </h3>
+
+        <p
+          class="text-pink-100 text-[15px] leading-relaxed mb-[30px]"
+        >
+          Feel free to contact me for collaboration, frontend projects,
+          creative ideas, or just to connect.
+        </p>
+
+        <div class="flex gap-[15px]">
+
+          <div
+            class="w-[45px] h-[45px] rounded-full bg-[#ff4da6] flex items-center justify-center cursor-pointer hover:scale-110 transition-transform"
+          >
+            f
+          </div>
+
+          <div
+            class="w-[45px] h-[45px] rounded-full bg-[#ff4da6] flex items-center justify-center cursor-pointer hover:scale-110 transition-transform"
+          >
+            t
+          </div>
+
+          <div
+            class="w-[45px] h-[45px] rounded-full bg-[#ff4da6] flex items-center justify-center cursor-pointer hover:scale-110 transition-transform"
+          >
+            ▶
+          </div>
+
+        </div>
+      </div>
+
+      <div>
+
+        <h3
+          class="font-bold text-[30px] mb-[20px]"
+        >
+          Let's Message me
+        </h3>
+
+        <div class="flex flex-col gap-[16px]">
+
+          <input
+            type="text"
+            placeholder="Your name"
+            class="rounded-[10px] px-[18px] py-[14px] outline-none bg-white text-black"
+          />
+
+          <input
+            type="email"
+            placeholder="Your email"
+            class="rounded-[10px] px-[18px] py-[14px] outline-none bg-white text-black"
+          />
+
+          <textarea
+            rows="5"
+            placeholder="Message"
+            class="rounded-[10px] px-[18px] py-[14px] outline-none bg-white text-black resize-none"
+          ></textarea>
+
+          <div class="text-right">
+
+            <button
+              class="btn bg-[#ff4da6] hover:bg-[#ff1a8c] text-white border-none px-[36px]"
+            >
+              Submit
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div
+      class="border-t border-pink-300 mt-[60px] pt-[25px] text-center text-pink-100"
+    >
+      © 2026 Papiya Portfolio | All Rights Reserved
+    </div>
+
+  </footer>
+
+</body>
+</html>
